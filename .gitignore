@@ -1,0 +1,7 @@
+# Ignore directories created by this project
+wwfc-data/
+postgresql/
+
+# Wii Client CA
+clientca.pem
+clientcakey.pem
