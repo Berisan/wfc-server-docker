@@ -1,7 +1,7 @@
 # Building wfc-server.
 # Note this file uses a named context (COPY --from=wfc-server). It is specified in the docker build command.
 
-FROM golang:1.24-alpine AS build
+FROM golang:1.27-alpine AS build
 
 WORKDIR /build
 
